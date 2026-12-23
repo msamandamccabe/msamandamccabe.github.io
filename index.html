@@ -12,7 +12,7 @@
 @media(max-width:760px){.wrap{width:calc(100% - 38px)}.header-inner{min-height:72px}.brand{gap:8px;font-size:.92rem}.monogram{width:34px;height:34px}nav{gap:17px;font-size:.8rem}.hero{padding:72px 0 60px}.section{padding:45px 0}.cards{grid-template-columns:1fr}.tile{min-height:0}.about{grid-template-columns:1fr;gap:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-.project{display:grid;grid-template-columns:1.35fr 1fr;align-items:stretch;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}.project-media{min-width:0;background:#090c10;display:flex;flex-direction:column;justify-content:center}.project-media video{display:block;width:100%;height:auto;aspect-ratio:960/544;object-fit:contain;background:#090c10}.media-caption{font-size:.75rem;color:var(--muted);padding:10px 16px;margin:0;border-top:1px solid var(--line)}.project-copy{padding:30px;display:flex;flex-direction:column;align-items:flex-start;gap:0}.project-copy h3{font-size:2.25rem;line-height:1.1;letter-spacing:-.04em;margin:0 0 10px}.project-role{color:var(--accent);font-weight:650;font-size:.81rem;letter-spacing:.06em;text-transform:uppercase;margin:0 0 16px}.project-copy p{color:var(--muted);font-size:.91rem;margin:0 0 18px}.project-copy h4{font-size:.86rem;margin:0 0 8px}.project-copy ul{padding-left:18px;margin:0 0 20px;color:#c5cdd7;font-size:.88rem;line-height:1.65}.project-copy .tags{margin-top:0}
+.project{display:grid;grid-template-columns:1.35fr 1fr;align-items:stretch;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}.project + .project{margin-top:20px}.media-caption a{text-decoration:underline;text-underline-offset:3px}.project-media{min-width:0;background:#090c10;display:flex;flex-direction:column;justify-content:center}.project-media video{display:block;width:100%;height:auto;aspect-ratio:960/544;object-fit:contain;background:#090c10}.media-caption{font-size:.75rem;color:var(--muted);padding:10px 16px;margin:0;border-top:1px solid var(--line)}.project-copy{padding:30px;display:flex;flex-direction:column;align-items:flex-start;gap:0}.project-copy h3{font-size:2.25rem;line-height:1.1;letter-spacing:-.04em;margin:0 0 10px}.project-role{color:var(--accent);font-weight:650;font-size:.81rem;letter-spacing:.06em;text-transform:uppercase;margin:0 0 16px}.project-copy p{color:var(--muted);font-size:.91rem;margin:0 0 18px}.project-copy h4{font-size:.86rem;margin:0 0 8px}.project-copy ul{padding-left:18px;margin:0 0 20px;color:#c5cdd7;font-size:.88rem;line-height:1.65}.project-copy .tags{margin-top:0}
 @media(max-width:820px){.project{grid-template-columns:1fr}.project-copy{padding:25px}.project-media video{aspect-ratio:960/544}}
 @media(max-width:460px){.header-inner{flex-wrap:wrap;gap:8px;padding:12px 0}.header-inner nav{margin-left:42px}}
 </style>
@@ -32,13 +32,13 @@
 </section>
 <section id="work" class="section" aria-labelledby="work-title">
 <h2 id="work-title">Selected work</h2>
-<article class="project">
+<article class="project" id="beerfest">
 <div class="project-media">
 <video controls playsinline preload="metadata" poster="media/beerfest.jpg" aria-label="Beerfest gameplay demo">
 <source src="media/beerfest.mp4" type="video/mp4">
 Your browser does not support embedded video. <a href="media/beerfest.mp4">Download the recording</a>.
 </video>
-<p class="media-caption">Gameplay recording · 18 seconds · audio available</p>
+<p class="media-caption">Gameplay recording · 18 seconds · audio available · <a href="media/beerfest.mp4">Open video</a></p>
 </div>
 <div class="project-copy">
 <h3>Beerfest</h3>
@@ -47,6 +47,23 @@ Your browser does not support embedded video. <a href="media/beerfest.mp4">Downl
 <h4>My contributions</h4>
 <ul><li>Created and integrated particle effects.</li><li>Implemented game audio.</li><li>Assembled and configured the game in Cocos Creator.</li><li>Refined selected existing Spine assets for optimization.</li><li>Created texture atlases with TexturePacker.</li><li>Handled technical integration and optimization.</li></ul>
 <div class="tags"><span class="tag">Cocos Creator</span><span class="tag">Spine</span><span class="tag">TexturePacker</span><span class="tag">Particles</span><span class="tag">Audio</span><span class="tag">Mobile / Desktop / Kiosk</span></div>
+</div>
+</article>
+<article class="project" id="lumber-jackpot">
+<div class="project-media">
+<video controls playsinline preload="metadata" poster="media/lumber-jackpot.jpg" aria-label="Myths and Legends: Lumber Jackpot gameplay demo">
+<source src="media/lumber-jackpot.mp4" type="video/mp4">
+Your browser does not support embedded video. <a href="media/lumber-jackpot.mp4">Download the recording</a>.
+</video>
+<p class="media-caption">Gameplay recording · 32 seconds · audio available · <a href="media/lumber-jackpot.mp4">Open video</a></p>
+</div>
+<div class="project-copy">
+<h3>Myths and Legends: Lumber Jackpot</h3>
+<p class="project-role">Technical art &amp; game implementation</p>
+<p>A lumberjack-themed interactive promotional game featuring an animated tree-chopping sequence and a reward reveal. Designed to support mobile, desktop, and kiosk screen resolutions.</p>
+<h4>My contributions</h4>
+<ul><li>Assembled and configured the game in Cocos Creator.</li><li>Optimized assets and technical integration.</li><li>Supported multiple platforms and screen resolutions.</li><li>Implemented game audio.</li><li>Integrated and optimized existing Spine assets.</li><li>Created texture atlases using TexturePacker.</li></ul>
+<div class="tags"><span class="tag">Cocos Creator</span><span class="tag">Spine</span><span class="tag">TexturePacker</span><span class="tag">Audio</span><span class="tag">Mobile / Desktop / Kiosk</span></div>
 </div>
 </article>
 </section>
